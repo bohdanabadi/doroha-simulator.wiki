@@ -42,9 +42,11 @@ The first step is to generate SSH private and public keys on your local machine.
 Use the following command
 `ssh-keygen`
 This will generate some keys and you'll have the following output
-`Output
+```
+Output
 Generating public/private rsa key pair.
-Enter file in which to save the key (/your_home/.ssh/id_rsa):`
+Enter file in which to save the key (/your_home/.ssh/id_rsa):
+```
 
 Press Enter and and a key will be generated in the `.ssh/` subdirectory or you can specify your own path
 
