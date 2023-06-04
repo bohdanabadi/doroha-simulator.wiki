@@ -11,7 +11,9 @@ Once we connect to the server on a terminal we have to enter the password we sel
 Create a new user command ```sudo add user 'username'```
 
 Then add this user to sudo group
-`sudo add 'username' sudo`
+```
+sudo add 'username' sudo
+```
 This will add the user to the sudo group and able to execute the highest privileges
 Use the below command to double check that the user was added to sudo
 `id 'username'`
