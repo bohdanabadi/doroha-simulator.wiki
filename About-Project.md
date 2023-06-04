@@ -30,7 +30,7 @@ This will store user related information, and the city of the map in order to ha
 ## FrontEnd 
 We will have a frontend web app, that display a simple map and cars driving to their destination and on the side list of trips and each trip ETA. We can also perhaps display a number by how much this trip being delayed versus if not obstacles occuring.
 In addition I want to include monitoring metrics that will give some info about the state of the app.
+![picture1_2](https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/b6e0b018-7d83-49f1-871a-b9c853b7259b)
 
-![image](https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/e25c6c93-a977-4bd8-9163-ad02c7ff1804)
 
 The outcome of this project is to go through all the hoops of developing software and mimic as much as possible production like practices in order to learn as much as possible.
