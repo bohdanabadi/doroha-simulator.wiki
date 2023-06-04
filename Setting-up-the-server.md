@@ -84,3 +84,38 @@ On your local machine where you generated the keys enter on your terminal
 ```
 ssh-copy-id username@remote_host
 ```
+Once you see the following output, it means that your public `.ssh/id_rsa.pub` key have been copied to the server
+```
+Output
+Number of key(s) added: 1
+
+Now try logging into the machine, with:   "ssh 'username@203.0.113.1'"
+and check to make sure that only the key(s) you wanted were added.
+```
+## Step 3 Authenticating to your server using SSH
+Lets use the following command to connect
+```
+ssh username@remote_host
+```
+Connecting for the first time might prompt this output.
+```
+Output
+The authenticity of host '203.0.113.1 (203.0.113.1)' can't be established.
+ECDSA key fingerprint is fd:fd:d4:f9:77:fe:73:84:e1:55:00:ad:d6:6d:22:fe.
+Are you sure you want to continue connecting (yes/no)? yes
+```
+This means that your local computer does not recognize the remote host. Type yes and `Enter`
+
+## Step 4 Disabling password based authentication
+This step adds additional layer of security and stops relying on password based authentication and prohibits brute force attempts from outsiders to guess your password.
+
+Lets execute these command on your remote server
+```
+sudo nano /etc/ssh/sshd_config
+```
+Once inside the file try to locate `PasswordAuthentication` key uncomment it by removing `#` and its value is `no` so it will look like this
+```
+...
+PasswordAuthentication no
+...
+```
