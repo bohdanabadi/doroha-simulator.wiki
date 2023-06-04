@@ -43,7 +43,7 @@ Enter passphrase (empty for no passphrase):`
 This is optional but recommended to provide a passphrase but remember even when `PasswordAuthentication` getsdisabled on the server you'll have to provide this passphrase every time you try to login with the SSH key.
 
 Once you hit enter you'll generate a key and get a similar output
-`Output
+``Output
 Your identification has been saved in /your_home/.ssh/id_rsa
 Your public key has been saved in /your_home/.ssh/id_rsa.pub
 The key fingerprint is:
@@ -59,7 +59,7 @@ The key's randomart image is:
 |o = oooooEo+ ...o|
 |.. o *o+=.*+o....|
 |    =+=ooB=o.... |
-+----[SHA256]-----+```
++----[SHA256]-----+``
 
 ### Step 2 Copying your key to your server
 
