@@ -59,7 +59,7 @@ The key's randomart image is:
 |o = oooooEo+ ...o|
 |.. o *o+=.*+o....|
 |    =+=ooB=o.... |
-+----[SHA256]-----+```
++----[SHA256]-----+ ```
 
 ### Step 2 Copying your key to your server
 
