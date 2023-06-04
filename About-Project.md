@@ -8,14 +8,14 @@ This will have a similar approach of simulating rides, but focusing on traffic a
 
 There will    
 ## Concept 
-![image](https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/bce73f75-b85f-46c1-8385-537808c60d3d)
+![traffic map-Page-2 drawio (1)](https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/5f02bddd-b5cc-4cd2-b0fd-84253cf23619)
 
 The basic idea that we will simulate someone driving from point A to point B and we need to navigate them using the fastest route that will take few things into our consideration. This wil take into consideration traffic levels and routes will keep updating accordingly.
 
 The main components will be be the Simulation engine, APIs, Database, and frontend.
 
+<img width="960" alt="img-6" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/60004444-6a95-44d7-bc8e-0af704c60dd5">
 
-<img width="960" alt="img-6" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/dbdbeb94-c7ca-4827-b533-2256865822a1">
 
 
 ## Simulation Engine
