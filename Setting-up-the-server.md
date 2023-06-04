@@ -7,7 +7,11 @@ Upon creating a server Digital ocean gives us the ability either to setup up an 
 <img width="1192" alt="image" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/924a10c9-bb48-42db-b138-2871067e0300">
 
 ## Create a user 
-Once we connect to the server on a terminal we have to enter the password we selected on server creation.
+Let's connect to our server first, lets press on the console button on digital ocean dashboard in the server dashboard
+
+<img width="645" alt="image" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/2b8b16e9-2a4a-47fb-88cb-eeec7da92d22">
+
+Once connected and prompted a new browser window with the console lets begin
 Create a new user command 
 ```
 sudo add user 'username'
@@ -18,11 +22,15 @@ sudo add 'username' sudo
 ```
 This will add the user to the sudo group and able to execute the highest privileges
 Use the below command to double check that the user was added to sudo
-`id 'username'`
+```
+id 'username'
+```
 
 ## Connect to server
 Now that a user have been added we can ssh to the server using the following command
-`ssh user@serveraddress`
+```
+ssh user@serveraddress
+```
 The server will now ask for the user password once entered correctly you'll have connected sucessfuly
 
 ## Setting up SSH keys
@@ -71,4 +79,6 @@ The key's randomart image is:
 There are couple of ways to copy your key to your server, I used `ssh-copy-id` command.
 
 On your local machine where you generated the keys enter on your terminal
-`ssh-copy-id username@remote_host`
+```
+ssh-copy-id username@remote_host
+```
