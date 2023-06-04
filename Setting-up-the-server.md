@@ -119,3 +119,15 @@ Once inside the file try to locate `PasswordAuthentication` key uncomment it by 
 PasswordAuthentication no
 ...
 ```
+Once finished save and close the file by pressing `CTRL+X` then `Y` to confirm the change and `ENTER`
+
+To make these changes into affect let's restart our `sshd` service by entering this command
+```
+sudo systemctl restart ssh
+```
+And finally lets try to reconnect on a new terminal from our local machine
+```
+ssh username@remote_host
+```
+
+Note : if you entered a passphrase when generating your ssh keys, you will be prompted every time you connect to provide the passphrase.
