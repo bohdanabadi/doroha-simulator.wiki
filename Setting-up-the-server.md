@@ -36,8 +36,7 @@ The server will now ask for the user password once entered correctly you'll have
 ## Setting up SSH keys
 As mentioned earlier once connected to the server you'll be prompted to enter a password. There is a better more secure way to do this with SSH keys and disabling password authentication and avoiding brute force password hacking.
 
-This guide described what I have done and its a summary of [this manual](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04)
-
+This guide is exactly what I did and a summary of [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04). Refer to the original tutorial for more details
 ### Step 1
 The first step is to generate SSH private and public keys on your local machine.
 
