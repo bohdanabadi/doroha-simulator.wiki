@@ -37,7 +37,7 @@ The server will now ask for the user password once entered correctly you'll have
 As mentioned earlier once connected to the server you'll be prompted to enter a password. There is a better more secure way to do this with SSH keys and disabling password authentication and avoiding brute force password hacking.
 
 This guide is exactly what I did and a summary of [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04). Refer to the original tutorial for more details
-### Step 1
+### Step 1 Generate SSH Keys
 The first step is to generate SSH private and public keys on your local machine.
 
 Use the following command
@@ -93,7 +93,7 @@ Number of key(s) added: 1
 Now try logging into the machine, with:   "ssh 'username@203.0.113.1'"
 and check to make sure that only the key(s) you wanted were added.
 ```
-## Step 3 Authenticating to your server using SSH
+### Step 3 Authenticating to your server using SSH
 Lets use the following command to connect
 ```
 ssh username@remote_host
@@ -107,7 +107,7 @@ Are you sure you want to continue connecting (yes/no)? yes
 ```
 This means that your local computer does not recognize the remote host. Type yes and `Enter`
 
-## Step 4 Disabling password based authentication
+### Step 4 Disabling password based authentication
 This step adds additional layer of security and stops relying on password based authentication and prohibits brute force attempts from outsiders to guess your password.
 
 Lets execute these command on your remote server
