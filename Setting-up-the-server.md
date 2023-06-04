@@ -10,7 +10,7 @@ Upon creating a server Digital ocean gives us the ability either to setup up an 
 Once we connect to the server on a terminal we have to enter the password we selected on server creation.
 Create a new user command
 
-`sudo add user 'username'`
+```sudo add user 'username'```
 
 Then add this user to sudo group
 `sudo add 'username' sudo`
