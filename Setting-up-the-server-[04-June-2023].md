@@ -107,7 +107,7 @@ Are you sure you want to continue connecting (yes/no)? yes
 ```
 This means that your local computer does not recognize the remote host. Type yes and `Enter`
 
-### Step 4 Disabling PASSWORD BASED AUTHENTICATION
+### Step 4 DISABLING PASSWORD BASED AUTHENTICATION
 This step adds additional layer of security and stops relying on password based authentication and prohibits brute force attempts from outsiders to guess your password.
 
 Lets execute these command on your remote server
