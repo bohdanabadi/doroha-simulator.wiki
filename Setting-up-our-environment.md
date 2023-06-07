@@ -48,7 +48,7 @@ And this should modify our go.mod file and add gin as a dependency.
 ### STEP 4 RUN THE APP
 Now let's run our app, let's modify our `main.go` file `func main()` to look like this
 
-```
+```go
 func main() {
 	r := gin.Default()
 
