@@ -6,7 +6,7 @@ Upon creating a server Digital ocean gives us the ability either to setup up an 
 
 <img width="1192" alt="image" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/924a10c9-bb48-42db-b138-2871067e0300">
 
-## Create a user 
+## Create A USER 
 Let's connect to our server first, lets press on the console button on digital ocean dashboard in the server dashboard
 
 <img width="645" alt="image" src="https://github.com/bohdanabadi/Traffic-Simulation/assets/24784589/2b8b16e9-2a4a-47fb-88cb-eeec7da92d22">
@@ -26,14 +26,14 @@ Use the below command to double check that the user was added to sudo
 id 'username'
 ```
 
-## Connect to server
+## Connect TO SERVER
 Now that a user have been added we can ssh to the server using the following command
 ```
 ssh user@serveraddress
 ```
 The server will now ask for the user password once entered correctly you'll have connected sucessfuly
 
-## Setting up SSH keys
+## Setting UP SSH KEYS
 As mentioned earlier once connected to the server you'll be prompted to enter a password. There is a better more secure way to do this with SSH keys and disabling password authentication and avoiding brute force password hacking.
 
 This guide is exactly what I did and a summary of [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04). Refer to the original tutorial for more details
@@ -77,7 +77,7 @@ The key's randomart image is:
 +----[SHA256]-----+
 ```
 
-### Step 2 Copying your key to your server
+### Step 2 COPYING YOUR KEY TO YOUR SERVER
 
 There are couple of ways to copy your key to your server, I used `ssh-copy-id` command.
 
@@ -93,7 +93,7 @@ Number of key(s) added: 1
 Now try logging into the machine, with:   "ssh 'username@203.0.113.1'"
 and check to make sure that only the key(s) you wanted were added.
 ```
-### Step 3 Authenticating to your server using SSH
+### Step 3 AUTHENTICATING TO YOUR SERVER USING SSH
 Lets use the following command to connect
 ```
 ssh username@remote_host
@@ -107,7 +107,7 @@ Are you sure you want to continue connecting (yes/no)? yes
 ```
 This means that your local computer does not recognize the remote host. Type yes and `Enter`
 
-### Step 4 Disabling password based authentication
+### Step 4 Disabling PASSWORD BASED AUTHENTICATION
 This step adds additional layer of security and stops relying on password based authentication and prohibits brute force attempts from outsiders to guess your password.
 
 Lets execute these command on your remote server
