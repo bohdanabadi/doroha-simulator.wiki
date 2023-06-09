@@ -4,3 +4,4 @@ Welcome to the Traffic-Simulation wiki
 2. [Setting up our server](https://github.com/bohdanabadi/Traffic-Simulation/wiki/2.-Setting-up-the-server). 04 June 2023
 3. [Setting up our environment](https://github.com/bohdanabadi/Traffic-Simulation/wiki/3.-Setting-up-our-environment). 06 June 2023
 4. [Deployment to our server](https://github.com/bohdanabadi/Traffic-Simulation/wiki/4.-Deployment-to-our-server). 07 June 2023
+5. [Github actions & Repo configuraion](https://github.com/bohdanabadi/Traffic-Simulation/wiki/5.-Github-Actions-&-Repo-Configuration). 08 June 2023
