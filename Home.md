@@ -7,4 +7,4 @@ Welcome to the Traffic-Simulation wiki
 5. [Github actions & Repo configuraion](https://github.com/bohdanabadi/Traffic-Simulation/wiki/5.-Github-Actions-&-Repo-Configuration). 08 June 2023
 6. [Domain setup](https://github.com/bohdanabadi/Traffic-Simulation/wiki/6.-Domain-Setup). 09 June 2023
 7. [HTTPS](https://github.com/bohdanabadi/Traffic-Simulation/wiki/HTTPS). 11 June 2023
-8. Environment Variables
+8. [Environment Variables](https://github.com/bohdanabadi/Traffic-Simulation/wiki/8.-Environment-Variables). 11 June 2023
