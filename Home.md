@@ -8,3 +8,4 @@ Welcome to the Traffic-Simulation wiki
 6. [Domain setup](https://github.com/bohdanabadi/Traffic-Simulation/wiki/6.-Domain-Setup). 09 June 2023
 7. [HTTPS](https://github.com/bohdanabadi/Traffic-Simulation/wiki/HTTPS). 11 June 2023
 8. [Environment Variables](https://github.com/bohdanabadi/Traffic-Simulation/wiki/8.-Environment-Variables). 11 June 2023
+9. [Introduce Frontend](https://github.com/bohdanabadi/Traffic-Simulation/wiki/9.-Introduce-frontend). 21 June 2023
