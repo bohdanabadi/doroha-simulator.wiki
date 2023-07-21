@@ -10,3 +10,4 @@ Welcome to the Traffic-Simulation wiki
 8. [Environment Variables](https://github.com/bohdanabadi/Traffic-Simulation/wiki/08.-Environment-Variables). 11 June 2023
 9. [Introduce Frontend](https://github.com/bohdanabadi/Traffic-Simulation/wiki/09.-Introduce-frontend). 21 June 2023
 10. [Project Restructure](https://github.com/bohdanabadi/Traffic-Simulation/wiki/10.-Project-Restructure). 22 June 2023
+11. [Installing Nginx](https://github.com/bohdanabadi/Traffic-Simulation/wiki/11.-Installing-Nginx). 19 July 2023
