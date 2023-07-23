@@ -11,3 +11,4 @@ Welcome to the Traffic-Simulation wiki
 9. [Introduce Frontend](https://github.com/bohdanabadi/Traffic-Simulation/wiki/09.-Introduce-frontend). 21 June 2023
 10. [Project Restructure](https://github.com/bohdanabadi/Traffic-Simulation/wiki/10.-Project-Restructure). 22 June 2023
 11. [Installing Nginx](https://github.com/bohdanabadi/Traffic-Simulation/wiki/11.-Installing-Nginx). 19 July 2023
+12. [API service changes for Nginx](https://github.com/bohdanabadi/Traffic-Simulation/wiki/12.-API-service-changes-for-Nginx). 23 July 2023
