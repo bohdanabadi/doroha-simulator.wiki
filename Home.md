@@ -15,3 +15,4 @@ Welcome to the Traffic-Simulation wiki
 13. [React Github Workflow [Build & Deployment]](https://github.com/bohdanabadi/Traffic-Simulation/wiki/13.-React-Github-Workflow-%5BBuild-&-Deployment%5D). 24 July 2023
 
 14. [Adding simulator module ](https://github.com/bohdanabadi/Traffic-Simulation/wiki/14.-Adding-simulator-module) 09 December 2023
+15. [Github workflow for simulator [Build & Deploy]](https://github.com/bohdanabadi/Traffic-Simulation/wiki/15.-Github-workflow-for-simulator-%5BBuild-&-Deploy%5D)
