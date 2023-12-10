@@ -13,3 +13,5 @@ Welcome to the Traffic-Simulation wiki
 11. [Installing Nginx](https://github.com/bohdanabadi/Traffic-Simulation/wiki/11.-Installing-Nginx). 19 July 2023
 12. [API service changes for Nginx](https://github.com/bohdanabadi/Traffic-Simulation/wiki/12.-API-service-changes-for-Nginx). 23 July 2023
 13. [React Github Workflow [Build & Deployment]](https://github.com/bohdanabadi/Traffic-Simulation/wiki/13.-React-Github-Workflow-%5BBuild-&-Deployment%5D). 24 July 2023
+
+14. [Adding simulator module ](https://github.com/bohdanabadi/Traffic-Simulation/wiki/14.-Adding-simulator-module)
