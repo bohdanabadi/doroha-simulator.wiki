@@ -17,3 +17,4 @@ Welcome to the Traffic-Simulation wiki
 14. [Adding simulator module ](https://github.com/bohdanabadi/Traffic-Simulation/wiki/14.-Adding-simulator-module) 09 December 2023
 15. [Github workflow for simulator [Build & Deploy]](https://github.com/bohdanabadi/Traffic-Simulation/wiki/15.-Github-workflow-for-simulator-%5BBuild-&-Deploy%5D) 11 December 2023
 16. [Database](https://github.com/bohdanabadi/Traffic-Simulation/wiki/16.-DB-&-Deploying) 19 December 2023
+17. [API Module](https://github.com/bohdanabadi/Traffic-Simulation/wiki/17.-API-Module) 
