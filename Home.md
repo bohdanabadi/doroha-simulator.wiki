@@ -2,9 +2,15 @@ Welcome to the Doroha-Simulator Wiki!
 
 # Introducing Doroha-Simulator
 
-Hello, and thank you for visiting! I'm a software engineer passionate about solving intricate problems that mirror real-life challenges. Today, I'm thrilled to share my latest project with you: the Doroha-Simulator, a cutting-edge traffic simulation application. Drawing inspiration from Juraj Majerik's Uber Clone project, Doroha-Simulator employs sophisticated algorithms and geospatial data to craft efficient travel paths while adeptly dodging traffic jams.
+Welcome, and thanks for stopping by! I'm a dedicated software engineer who thrives on tackling complex issues reflective of actual challenges faced in the real world. I'm excited to present my newest endeavor to you: the Doroha-Simulator, an advanced application designed for traffic simulation. Inspired by Juraj Majerik's work on the Uber Clone project, the Doroha-Simulator utilizes advanced algorithms and geospatial information to develop optimal travel routes, all while skillfully avoiding congestion.
 
-At its core, Doroha-Simulator is akin to a simplified version of Google Maps Directions. It focuses on a condensed map area and considers simpler factors influencing routes like traffic conditions and shortest possible paths.
+At its heart, the Doroha-Simulator is an automated journey simulation tool that showcases vehicle movement on a map, fully orchestrated by the system with no user interaction beyond observation. It animates vehicles navigating through a specified map area, where their movement is calculated to closely emulate real-life travel dynamics. This is achieved by taking into account factors like the maximum allowable speed, the type of surface being traveled on...etc The simulation aims to deliver a realistic representation of how vehicles move, offering users a visual experience of travel paths without the need for input, focusing solely on the spectacle of simulated movement
+
+
+### The term "Doroha Simulator" can be broken down into two words with distinct meanings:
+
+Doroha: This word is of Slavic origin, commonly found in languages like Ukrainian and Russian, where it translates to "road" or "path". It conveys the concept of travel, journey, or the medium through which movement occurs.
+Simulator: A simulator is a system or software designed to model or replicate the conditions of a process or operation. In technology and software development, simulators are used to recreate real-world scenarios in a controlled environment for testing, training, or educational purposes.
 
 ## Concept
 
