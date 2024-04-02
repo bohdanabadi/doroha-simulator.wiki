@@ -7,10 +7,11 @@ Welcome, and thanks for stopping by! I'm a dedicated software engineer who thriv
 At its heart, the Doroha-Simulator is an automated journey simulation tool that showcases vehicle movement on a map, fully orchestrated by the system with no user interaction beyond observation. It animates vehicles navigating through a specified map area, where their movement is calculated to closely emulate real-life travel dynamics. This is achieved by taking into account factors like the maximum allowable speed, the type of surface being traveled on...etc The simulation aims to deliver a realistic representation of how vehicles move, offering users a visual experience of travel paths without the need for input, focusing solely on the spectacle of simulated movement
 
 
-### The term "Doroha Simulator" can be broken down into two words with distinct meanings:
+### The term "Doroha Simulator" can be broken down into two words with distinct 
 
-Doroha: This word is of Slavic origin, commonly found in languages like Ukrainian and Russian, where it translates to "road" or "path". It conveys the concept of travel, journey, or the medium through which movement occurs.
-Simulator: A simulator is a system or software designed to model or replicate the conditions of a process or operation. In technology and software development, simulators are used to recreate real-world scenarios in a controlled environment for testing, training, or educational purposes.
+* _**Doroha**_: This word is of Slavic origin, commonly found in Ukrainian  languages, where it translates to "road" or "path". It conveys the concept of travel, journey, or the medium through which movement occurs.
+
+* _**Simulator**_: A simulator is a system or software designed to model or replicate the conditions of a process or operation. In technology and software development, simulators are used to recreate real-world scenarios in a controlled environment for testing, training, or educational purposes.
 
 ## Concept
 
